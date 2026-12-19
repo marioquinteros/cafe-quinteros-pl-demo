@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dynamic P&amp;L | Café Quinteros (Demo)</title>
+<meta name="description" content="Interactive demo of the Café Quinteros Dynamic P&L: daily profit and loss, trends, projections, profit share and bilingual debriefs. All data is fictional.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A6670'/%3E%3Cpath d='M18 26h24v14a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10V26z' fill='%23fff'/%3E%3Cpath d='M42 29h4a5 5 0 0 1 0 10h-4' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="brandrow">
+        <h1>Dynamic P&amp;L | Café Quinteros</h1>
+        <span class="demo-tag" id="demo-tag">Demo</span>
+      </div>
+      <p class="tag" id="tag"></p>
+    </div>
+    <div class="seg" id="langbox" role="group">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div id="banners"></div>
+  <main id="view" role="tabpanel"></main>
+  <p class="foot-note" id="foot"></p>
+</div>
+<div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">This interactive demo needs JavaScript.</p></noscript>
+<script src="demo-data.js"></script>
+<script src="logic.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
